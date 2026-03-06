@@ -12,10 +12,21 @@
 
 Choose a topic below to learn more about setting up and using the dashboard:
 
-* 🚀 **[[Installation & Setup]]** – System requirements, `.env` configuration, and first-time startup.
-* 🔐 **[[Security & User Roles]]** – How authorization works, setting up 2FA, and the difference between Admin and User roles.
-* 🔑 **[[Global Secrets & Widgets]]** – How to connect external APIs (Proxmox, Pi-hole, Uptime Kuma) so they work "out-of-the-box" for all users.
-* 🛠️ **[[Troubleshooting (FAQ)]]** – What to do if Docker socket permissions fail, how to reset passwords, and reading logs.
+### 🚀 Getting Started
+* **[[Installation & Setup]]** – System requirements, `.env` configuration, and first-time startup.
+
+### 🛡️ Security & Access
+* **[[Security & User Roles]]** – How authorization works, setting up 2FA, and the difference between Admin and User roles.
+* **[[OAuth & SMTP Configuration]]** – Setup passwordless GitHub login and Google App Passwords for emails.
+
+### 🧩 Integrations
+* **[[Global Secrets & Widgets]]** – How to connect external APIs so they work "out-of-the-box" for all users.
+* **[[Supported Apps & Autodiscovery]]** – List of officially supported Docker images and how the scanner works.
+
+### 👨‍🔧 Maintenance & Support
+* **[[Updating & Maintenance]]** – Safe ways to update the dashboard and backup your database.
+* **[[Troubleshooting (FAQ)]]** – Fixing Docker socket permissions, NextAuth errors, and password resets.
+* **[[Developer Guide: Creating Widgets]]** – Architecture overview for building your own widgets.
 
 ---
 *Have an idea for a new feature? Visit the [Issues](https://github.com/Vesse00/homelab-dashboard/issues) tab and share it with us!*
