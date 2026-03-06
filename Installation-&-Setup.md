@@ -39,7 +39,7 @@ DATABASE_URL="file:./dev.db"
 NEXTAUTH_SECRET="your_very_long_and_unique_string_here"
 
 # Enter the URL where the Dashboard will be accessible (including port)
-NEXTAUTH_URL="[http://192.168.1.100:3003](http://192.168.1.100:3003)"
+NEXTAUTH_URL="http://192.168.x.x:3003"
 
 # 3. GLOBAL SECRETS - Key Encryption (Required!)
 # WARNING: This key MUST be EXACTLY 32 CHARACTERS long. 
@@ -70,6 +70,6 @@ Our project uses an integrated script that simultaneously starts the Next.js app
 npm run dev
 ```
 
-Once you see the startup messages in your console indicating the server is running on port `3003`, open your browser and enter your address (e.g., `http://localhost:3003`).
+Once you see the startup messages in your console indicating the server is running on port `3003`, open your browser and enter your address (e.g., `http://192.168.x.x:3003`).
 
 > 💡 **Important:** The first user to register in the system (or log in via GitHub) automatically receives the **ADMIN** role. Subsequent users will be treated as standard users (USER). Read more about this in the [[Security & User Roles]] section.
